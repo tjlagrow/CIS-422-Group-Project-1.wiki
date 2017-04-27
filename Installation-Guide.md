@@ -7,7 +7,7 @@ To start using Team Building Project, you'll need to get the code. Here's how.
 
 # How to Install:
 
-## What you will need for a standard users:
+## What you will need for a non-coder users:
 
 1. After Git has been installed, navigate to a local folder you would like to store the application (~ 427 MB).
 1. Navigate to the [install executable](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/install.sh) and add the executable to the local file location.
@@ -19,7 +19,7 @@ chmod +x install.sh
 5. If a web browser does not open, navigate to http://localhost:9000 in your web browser to try it out!
 6. Go to [User wiki](https://github.com/tjlagrow/CIS-422-Group-Project-1/wiki/User) if you need help navigating the application.
 
-## What you will need for a Superuser:
+## What you will need for a knowledgeable users:
 - Python3
 - JavaScript
 - nodejs
