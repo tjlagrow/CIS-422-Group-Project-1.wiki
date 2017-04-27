@@ -16,7 +16,7 @@ Timestamp,Full Name,UOregon Email,Sunday,Monday,Tuesday,Wednesday,Thursday,Frida
 2017/04/11 1:13:23 PM MDT,Puddles McPoodle,puddles@uoregon.edu,11am;10am;4pm;5pm;12pm;3pm,,,6pm;7pm;9am;5pm,2pm;5pm;4pm;11am;9am;3pm;8pm;8am;10am;1pm,,10am;3pm;2pm;8am;11am
 ```
 
-However, this also takes a long time to fill out enough forms to have sufficient data.  It also becomes hard to generate "realistic" data.  So, we decided to generate some Toy Data with random increments of hours from 8am to 8pm:
+However, this also takes a long time to fill out enough forms to have sufficient data.  It also becomes hard to generate "realistic" data.  So, we decided to generate some Toy Data with [a dummy script](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Other_Files/Generating%20Toy%20Data/randDataGen.py) with random increments of hours from 8am to 8pm:
 
 - [Test Set 1](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Other_Files/Test_Data/Test_Data_For_422_Large.csv)
 - [Test Set 2](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Other_Files/Test_Data/Test_Data_For_422_Small.csv)
