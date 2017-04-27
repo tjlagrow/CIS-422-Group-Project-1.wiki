@@ -32,7 +32,7 @@ After compiling the .csv file with all of your student's names, email, and avail
 
 When our program starts running, select your .csv file on the left side of the screen and click on "Import".
 
-After the .csv file is imported, please wait while our program crunches the numbers and compiles the top three teams.  We have optimized the amount of permutations needed (10000 as described in the [Developer wiki]()) which will take around 5-10 seconds after start sorting depending on local system specifications. 
+After the .csv file is imported, please wait while our program crunches the numbers and compiles the top three teams.  We have optimized the amount of permutations needed (10000 as described in the [Developer wiki](https://github.com/tjlagrow/CIS-422-Group-Project-1/wiki/Developer-Architecture)) which will take around 5-10 seconds after start sorting depending on local system specifications. 
 
 Once we have come up with the most compatible teams that we could find, you the user will be able to tweak these results.
 Just in case a student has requested particular teammates, or you know that certain students do not work well together.  There is a place to put unassigned team and a feature to add more teams!
