@@ -9,7 +9,8 @@ To start using Team Building Project, you'll need to get the code. Here's how.
 
 ## What you will need for a standard users:
 
-//TODO Matt put the config script here
+1. Navigate to the [install executable](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/install.sh)
+1.
 
 ## What you will need for a Superuser:
 - Python3
@@ -55,7 +56,7 @@ npm install react-dom
 
 ## How to get files from our Repo
 ```
-git clone https://github.com/tjlagrow/CIS-422-Group-Project-1
+git clone https://github.com/tjlagrow/CIS-422-Group-Project-1.git
 npm run build
 node server
 ```
