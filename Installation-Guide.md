@@ -7,7 +7,11 @@ To start using Team Building Project, you'll need to get the code. Here's how.
 
 # How to Install:
 
-## What you will need
+## What you will need for a standard users:
+
+//TODO Matt put the config script here
+
+## What you will need for a Superuser:
 - Python3
 - JavaScript
 - nodejs
