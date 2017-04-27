@@ -9,8 +9,15 @@ To start using Team Building Project, you'll need to get the code. Here's how.
 
 ## What you will need for a standard users:
 
-1. Navigate to the [install executable](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/install.sh)
-1.
+1. After GIT has been installed, navigate to a local folder you would like to store the application (~ 427 MB).
+1. Navigate to the [install executable](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/install.sh) and add the executable to the local file location.
+1. Run the command on terminal:
+```
+chmod +x install.sh
+```
+to make sure the file will execute.
+1. The file will clone the Git Repository, the necessary packages, and start React!
+1. If a web browser does not open, navigate to http://localhost:9000 in your web browser to try it out!
 
 ## What you will need for a Superuser:
 - Python3
