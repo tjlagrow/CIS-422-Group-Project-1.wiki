@@ -56,4 +56,5 @@ npm run build
 node server
 ```
 
+## Run It!
 Then go to http://localhost:9000 in your web browser to try it out!
