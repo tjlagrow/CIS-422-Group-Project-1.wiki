@@ -19,10 +19,10 @@ Timestamp,Full Name,UOregon Email,Sunday,Monday,Tuesday,Wednesday,Thursday,Frida
 However, this also takes a long time to fill out enough forms to have sufficient data.  It also becomes hard to generate "realistic" data.  So, we decided to generate some Toy Data with random increments of hours from 8am to 8pm:
 
 - [Test Set 1](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Other_Files/Test_Data_For_422_Large.csv)
-- [Test Set 2](CIS-422-Group-Project-1/Other_Files/Test_Data_For_422_Small.csv)
-- [Test Set 3](CIS-422-Group-Project-1/Other_Files/Test_Data/Test_Data_For_422_Large1.csv)
-- [Test Set 4](CIS-422-Group-Project-1/Other_Files/Test_Data/Test_Data_For_422_Large2.csv)
-- [Test Set 5](CIS-422-Group-Project-1/Other_Files/Test_Data/Test_Data_For_422_Large3.csv)
+- [Test Set 2](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Other_Files/Test_Data_For_422_Small.csv)
+- [Test Set 3](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Other_Files/Test_Data/Test_Data_For_422_Large1.csv)
+- [Test Set 4](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Other_Files/Test_Data/Test_Data_For_422_Large2.csv)
+- [Test Set 5](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Other_Files/Test_Data/Test_Data_For_422_Large3.csv)
 
 Please feel free to use our data if you do not have our own!
 
