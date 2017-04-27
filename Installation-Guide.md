@@ -6,31 +6,56 @@ To start using Team Building Project, you'll need to get the code. Here's how.
 1. [Set up Git](https://help.github.com/articles/set-up-git/)
 1. Click the "Fork" button above to [fork this repo](https://help.github.com/articles/fork-a-repo/)
 
-# Install web development environment
-
-## Database
-
-1. Install [PostgreSQL](https://www.postgresql.org/download)
-
-## Ruby
-1. Install [rvm](http://rvm.io)
-1. Use rvm to install Ruby. In a terminal, go to your growstuff directory and run `rvm install $(< .ruby-version)`
-1. Create a Ruby gemset. This holds the packages you need for growstuff separate from everything else. Run `rvm gemset create $(< .ruby-gemset)`
-1. Install Bundler: `gem install bundle`
-
-# Install Growstuff
 
 If you're using Mac OS X and installed PostgreSQL using Postgres.app, run this:
 ```
 gem install pg -v '0.19.0' -- --with-pg-config=/Applications/Postgres.app/Contents/Versions/latest/bin/pg_config
 ```
 
-1. Run `bundle install` to install all the remaining dependencies.
-1. Create your test database: `RAILS_ENV=development rake db:create`
-1. Setup your test database: `RAILS_ENV=development rake db:setup`
 
 
-# Test it
-If you run `bundle exec rspec` it should run all the tests and have no failures. Yay!
+How to Install:
 
-You can also run `rails server` then go to http://localhost:3000 in your web browser to try it out.
+
+## What you will need ##
+Python3
+JavaScript
+nodejs
+React
+Babble
+Babble Core
+WebPack
+Files from our Repo
+
+
+## How to install Python ##
+https://www.python.org/downloads/
+Depending on your computer, this may come pre-installed.
+
+
+## How to install Node ##
+https://nodejs.org/en/download/package-manager/
+
+Or, on Ubuntu-Linux:
+curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - sudo apt-get install -y nodejs
+
+
+## How to install Babble, Babble Core, WebPack ##
+npm install babble
+npm install babble-core
+npm install webpack
+
+
+## How to install React ##
+https://facebook.github.io/react/docs/installation.html
+
+Or, on Linux:
+npm install react-dom
+
+
+## How to get files from our Repo ##
+git clone https://github.com/tjlagrow/CIS-422-Group-Project-1
+npm run build
+node server
+
+Then go to http://localhost:9000 in your web browser to try it out!
