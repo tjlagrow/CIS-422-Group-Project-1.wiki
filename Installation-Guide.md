@@ -20,6 +20,7 @@ chmod +x install.sh
 1. The file will clone the Git Repository, the necessary packages, and start React!
 1. If a web browser does not open, navigate to http://localhost:9000 in your web browser to try it out!
 1. Go to [User wiki](https://github.com/tjlagrow/CIS-422-Group-Project-1/wiki/User) if you need help navigating the application.
+
 (Note: the install script requires Ubuntu, Mint or any Linux system that supports apt-get, Node.js and Python)
 
 ### What you will need for a knowledgeable users:
