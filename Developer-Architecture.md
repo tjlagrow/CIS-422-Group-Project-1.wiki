@@ -98,6 +98,24 @@ SO! We decided to take a sub-section of these unique permutations give a class s
 
 ![alt text](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Other_Files/testing_algo.png)
 
+
+
+| Test_Data_For_422_Large.csv      |
+| --------------- |:--------------:| ------------|:-------------:|-----------------|:---------------:|		
+|numOfPerms	  | sizeOfData	   | timeToRun	 | topModelScore | avgScoreFloored | hoursTranslated |
+| --------------- |:--------------:| ------------|:-------------:|-----------------|:---------------:|		
+|100	          |500 KB	   |.239s	 |1813	         |87	           |34               |
+|1000	          |4.87 MB	   |.574s	 |1814	         |87	           |34               |
+|2000	          |9.75 MB	   |.962s	 |1816	         |87	           |34               |
+|5000	          |24.3 MB	   |2.036s	 |1819	         |87	           |34               |
+|10000	          |48.7 MB	   |3.853s	 |1819	         |87	           |34               |
+|25000	          |121 MB	   |9.313s	 |1824	         |88	           |35               |
+|50000	          |243 MB	   |17.780s      |1822	         |88	           |35               |
+|100000        	  |487 MB	   |36.540s      |1824	         |88	           |35               |
+|200000	          |975 MB	   |1m 11.318s	 |1822	         |88	           |35               |
+500000	          |2.37 GB	   |3m 3.149s	 |1826	         |88	           |35               |
+
+
 There is not a significant variance between any amount of permutation other than size of the files to keep the permutations.  We choose to go with 10000 permutations because of the speed of around 5-10 seconds of computation. We do not include 100000, 200000, and 500000 because of size of directories.  This might be changed in the future.  This result shows that there is a need to keep progressing with our algorithm as we march on.  As we add different amounts of weight to different skills, languages, hair color, etc, we will see a significant difference in optimization.
 
 The [algorithm code can be found here.](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Back_End/Main.py)  The docstring of each class and method full explain to a developer.
