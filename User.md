@@ -39,3 +39,5 @@ Just in case a student has requested particular teammates, or you know that cert
 
 After everything is said and done, you will be able to export a full .csv file to help your students find their group.
 
+# Looking for the Output.csv file?
+[Its is stored in ~/Front_End/Storage/output.csv](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Front_End/storage/output.csv)
