@@ -76,5 +76,14 @@ npm run build
 node server
 ```
 
+## How to build the software
+```
+cd Front_End
+npm run build
+```
+
 ## Run It!
+```
+node Front_End/server
+```
 Then go to http://localhost:9000 in your web browser to try it out!
