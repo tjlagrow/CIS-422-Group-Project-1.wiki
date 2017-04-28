@@ -59,6 +59,7 @@ https://facebook.github.io/react/docs/installation.html
 
 Or, on Linux:
 ```
+npm install react
 npm install react-dom
 ```
 
