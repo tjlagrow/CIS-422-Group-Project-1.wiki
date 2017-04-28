@@ -63,7 +63,7 @@ After a week or so, we realized that the amount of unique permutations is comput
 * 20 - 20!/((((3!)^4)*((4!)^2))*6!) = 4526522000
 * 21 - 21!/(((3!)^7)*7!) = 36212176000
 * 22 - 22!/((((3!)^6)*((4!)^1))*7!) = 199166968000
-    * (this is already more stars in the sky, ~100 billion)
+    * **(this is already more stars in the sky, ~100 billion)**
 * 23 - 23!/((((3!)^5)*((4!)^2))*7!) = 1145210066000
 * 24 - 24!/(((3!)^8)*8!) = 9161680528000
 * 25 - 25!/((((3!)^7)*((4!)^1))*8!) = 57260503300000
