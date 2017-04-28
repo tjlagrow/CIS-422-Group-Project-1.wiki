@@ -116,6 +116,23 @@ Test_Data_For_422_Large.csv
 500000	          |2.37 GB	   |3m 3.149s	 |1826	         |88	           |35               |
 
 
+Test_Data_For_422_Large3.csv      
+
+|numOfPerms	  | sizeOfData	   | timeToRun	 | topModelScore | avgScoreFloored | hoursTranslated |
+| --------------- |:--------------:| ------------|:-------------:|-----------------|:---------------:|		
+|100	          |500 KB	   |0.107s	 |1540	         |88	           |34               |
+|1000	          |4.87 MB	   |0.380s	 |1548	         |88	           |34               |
+|2000	          |9.75	MB         |0.686s	 |1546	         |88	           |34               |
+|5000	          |24.3	MB         |1.618s	 |1549	         |88	           |34               |
+|10000	          |48.7	MB         |3.170s	 |1547	         |88	           |34               |
+|25000	          |121 MB          |7.960s	 |1551	         |89	           |35               |
+|50000	          |243 MB	   |15.246s	 |1552	         |89	           |35               |
+|100000	          |487 MB	   |31.131s	 |1553	         |89	           |35               |
+|200000	          |975 MB	   |1m4.892s	 |1552	         |89	           |35               |
+|500000	          |2.37 GB	   |2m36.727s	 |1553	         |89	           |35               |
+
+
+
 There is not a significant variance between any amount of permutation other than size of the files to keep the permutations.  We choose to go with 10000 permutations because of the speed of around 5-10 seconds of computation. We do not include 100000, 200000, and 500000 because of size of directories.  This might be changed in the future.  This result shows that there is a need to keep progressing with our algorithm as we march on.  As we add different amounts of weight to different skills, languages, hair color, etc, we will see a significant difference in optimization.
 
 The [algorithm code can be found here.](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Back_End/Main.py)  The docstring of each class and method full explain to a developer.
