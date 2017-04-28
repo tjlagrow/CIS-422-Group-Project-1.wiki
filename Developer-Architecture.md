@@ -100,8 +100,8 @@ SO! We decided to take a sub-section of these unique permutations give a class s
 
 
 
-| Test_Data_For_422_Large.csv      |
-| --------------- |:--------------:| ------------|:-------------:|-----------------|:---------------:|		
+Test_Data_For_422_Large.csv      
+
 |numOfPerms	  | sizeOfData	   | timeToRun	 | topModelScore | avgScoreFloored | hoursTranslated |
 | --------------- |:--------------:| ------------|:-------------:|-----------------|:---------------:|		
 |100	          |500 KB	   |.239s	 |1813	         |87	           |34               |
