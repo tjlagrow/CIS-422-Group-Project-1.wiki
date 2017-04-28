@@ -130,7 +130,7 @@ Test_Data_For_422_Large3.csv
 
 
 
-There is not a significant variance between any amount of permutation other than size of the files to keep the permutations.  We choose to go with 10000 permutations because of the speed of around 5-10 seconds of computation. We do not include 100000, 200000, and 500000 because of size of directories.  This might be changed in the future.  This result shows that there is a need to keep progressing with our algorithm as we march on.  As we add different amounts of weight to different skills, languages, hair color, etc, we will see a significant difference in optimization.
+There is not a significant variance between any amount of permutation other than size of the files to keep the permutations.  We choose to go with 10000 permutations because of the speed of around 5-10 seconds of computation. We do not include 100000, 200000, and 500000 in the software download because of size of directories.  This might be changed in the future.  This result shows that there is a need to keep progressing with our algorithm as we march on.  As we add different amounts of weight to different skills, languages, hair color, etc, we will see a significant difference in optimization.
 
 The [algorithm code can be found here.](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Back_End/Main.py)  The docstring of each class and method full explain to a developer.
 
