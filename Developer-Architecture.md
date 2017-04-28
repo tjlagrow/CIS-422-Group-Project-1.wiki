@@ -94,7 +94,7 @@ After a week or so, we realized that the amount of unique permutations is comput
 * 50 - 50!/((((3!)^14)*((4!)^2))*16!) = 32204405759440789490784111944000000000
 
 
-SO! We decided to take a sub-section of these unique permutations give a class size.  We did this by generating random orderings of the class size by index and then grouping them. The [code can be found here.](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Back_End/PermutationGeneration.py)  By modifying the global variables, you can choose the amount of permutations.  We tested increments of 100, 1000, 2000, 5000, 10000, 25000, 100000, 200000, and 500000.  These were the results from two of our test files:
+SO! We decided to take a sub-section of these unique permutations give a class size.  We did this by generating random orderings of the class size by index and then grouping them. The [code can be found here.](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Back_End/PermutationGeneration.py)  By modifying the global variables, you can choose the amount of permutations.  We tested increments of 100, 1000, 2000, 5000, 10000, 25000, 100000, 200000, and 500000 on a Lenovo ThickPad P50 with 64 GB quadcore Intel Xeon Processor.  These were the results from two of our test files:
 
 
 Test_Data_For_422_Large.csv      
