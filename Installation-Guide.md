@@ -18,9 +18,9 @@ To start using Team Building Project, you'll need to get the code. Here's how.
 chmod +x install.sh
 ```
 (Note: the install script requires Ubuntu, Mint or any Linux system that supports apt-get, Node.js and Python)
-4. The file will clone the Git Repository, the necessary packages, and start React!
-5. If a web browser does not open, navigate to http://localhost:9000 in your web browser to try it out!
-6. Go to [User wiki](https://github.com/tjlagrow/CIS-422-Group-Project-1/wiki/User) if you need help navigating the application.
+1. The file will clone the Git Repository, the necessary packages, and start React!
+1. If a web browser does not open, navigate to http://localhost:9000 in your web browser to try it out!
+1. Go to [User wiki](https://github.com/tjlagrow/CIS-422-Group-Project-1/wiki/User) if you need help navigating the application.
 
 ### What you will need for a knowledgeable users:
 - Python3
