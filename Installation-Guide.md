@@ -66,6 +66,8 @@ npm install react-dom
 ## How to get files from our Repo
 ```
 git clone https://github.com/tjlagrow/CIS-422-Group-Project-1.git
+cd CIS-422-Group-Project-1/Front_End
+npm install
 npm run build
 node server
 ```
