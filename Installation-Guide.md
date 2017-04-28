@@ -72,8 +72,6 @@ npm install react-dom
 git clone https://github.com/tjlagrow/CIS-422-Group-Project-1.git
 cd CIS-422-Group-Project-1/Front_End
 npm install
-npm run build
-node server
 ```
 
 ## How to build the software
