@@ -30,14 +30,13 @@ However, this also takes a long time to fill out enough forms to have sufficient
 
 After compiling the .csv file with all of your student's names, email, and available times, run our program.
 
-When our program starts running, select your .csv file on the left side of the screen and click on "Import".
+When our program starts running, select your .csv file by clicking on the "Import" labeled button.
 
-After the .csv file is imported, please wait while our program crunches the numbers and compiles the top three teams.  We have optimized the amount of permutations needed (10000 as described in the [Developer wiki](https://github.com/tjlagrow/CIS-422-Group-Project-1/wiki/Developer-Architecture)) which will take around 5-10 seconds after start sorting depending on local system specifications. 
+After the .csv file is imported, click "Process" then please wait while our program crunches the numbers and compiles the top three teams.  We have optimized the amount of permutations needed (10000 as described in the [Developer wiki](https://github.com/tjlagrow/CIS-422-Group-Project-1/wiki/Developer-Architecture)) which will take around 5-10 seconds after start sorting depending on local system specifications. 
 
-Once we have come up with the most compatible teams that we could find, you the user will be able to tweak these results.
+Once we have come up with the most compatible teams that we could find, you the user will be able to tweak these results by click on a team member and dragging it to the desired team.
 Just in case a student has requested particular teammates, or you know that certain students do not work well together.  There is a place to put unassigned team and a feature to add more teams!
 
-After everything is said and done, you will be able to export a full .csv file to help your students find their group.
+After everything is said and done, click "Finish then you will be able to export a full .csv file to help your students find their group.
 
-# Looking for the Output.csv file?
-[Its is stored in ~/Front_End/Storage/output.csv](https://github.com/tjlagrow/CIS-422-Group-Project-1/blob/master/Front_End/storage/output.csv)
+Once you click "Export", a file name "Output.csv" will begin downloading.
