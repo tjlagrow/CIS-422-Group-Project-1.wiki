@@ -6,7 +6,7 @@ The idea of this project to solve the problem that occurs at the start of every 
 
 # Design
 
-The goal is to ideally group a class into teams of 3 (4 if there is an obscure number of people).
+The goal is to ideally group a class into teams of 3 people (4 people if there is an obscure number of people).
 
 ### Parameters/Assumptions
 
